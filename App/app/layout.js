@@ -9,7 +9,7 @@ import { AuthProvider } from "@/components/providers/AuthProvider"; // Import yo
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const metadata = {
-  title: "GenXAI Voice Funnel",
+  title: "AgenzReach Voice Funnel",
   description: "AI voice calling, lead qualification, and sales intelligence for targeted business outreach.",
 };
 

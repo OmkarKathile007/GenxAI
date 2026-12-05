@@ -239,7 +239,7 @@ function HeroSection() {
           <Link href="/" className="flex items-center gap-2.5">
             <AudioLines className="h-6 w-6 text-blue-500" />
             <span className="text-lg font-bold tracking-tight text-white">
-              GenxAI
+              AgenzReach
             </span>
           </Link>
 

@@ -116,7 +116,7 @@ export default function VoiceAgentPage() {
                 filter: "drop-shadow(0 0 20px rgba(34,211,238,0.35))",
               }}
             >
-              GenXAI
+              AgenzReach
             </h1>
 
             <div className="flex h-6 items-center justify-center gap-2">
