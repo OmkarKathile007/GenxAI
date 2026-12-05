@@ -72,7 +72,7 @@ export default function LoginPage() {
       <div className="relative w-full max-w-md rounded-2xl border border-white/10 bg-black/40 p-8 shadow-2xl backdrop-blur-xl">
         <div className="mb-8 text-center">
           <h1 className="mb-2 text-3xl font-bold text-white">Welcome back</h1>
-          <p className="text-gray-400">Sign in to your GenXAI workspace</p>
+          <p className="text-gray-400">Sign in to your AgenzReach workspace</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-6" noValidate>

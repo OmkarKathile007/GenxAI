@@ -77,7 +77,7 @@ export default function WorkspaceShell({ children }) {
                 <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border-2 border-[#0a0b0f] bg-emerald-400" />
               </span>
               <div>
-                <p className="text-sm font-semibold tracking-tight text-white">GenXAI Voice Funnel</p>
+                <p className="text-sm font-semibold tracking-tight text-white">AgenzReach Voice Funnel</p>
                 <p className="text-[11px] text-zinc-500">Customer acquisition OS</p>
               </div>
             </div>

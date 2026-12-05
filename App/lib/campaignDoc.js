@@ -153,7 +153,7 @@ export function buildCampaignDoc(campaign, plan) {
 <body>
   <div class="page">
     <div class="cover">
-      <div class="brand">GenXAI Voice Funnel · Campaign Plan</div>
+      <div class="brand">AgenzReach Voice Funnel · Campaign Plan</div>
       <h1>${esc(campaign.name)}</h1>
       <div class="sub">7-Day Revenue Execution Plan</div>
       <div class="date">Generated ${esc(today)}</div>
@@ -184,7 +184,7 @@ export function buildCampaignDoc(campaign, plan) {
     <div class="section-title">Daily Execution</div>
     ${days}
 
-    <div class="footer">Built with GenXAI Voice Funnel — turn conversations into revenue.</div>
+    <div class="footer">Built with AgenzReach Voice Funnel — turn conversations into revenue.</div>
   </div>
 </body>
 </html>`;

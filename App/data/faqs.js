@@ -1,8 +1,8 @@
 export const faqs = [
   {
-    question: "What is GenXAI Voice Funnel?",
+    question: "What is AgenzReach Voice Funnel?",
     answer:
-      "GenXAI Voice Funnel is a business workspace for AI phone outreach, lead qualification, call scheduling, and sales intelligence.",
+      "AgenzReach Voice Funnel is a business workspace for AI phone outreach, lead qualification, call scheduling, and sales intelligence.",
   },
   {
     question: "How does the AI voice agent know what to say?",
@@ -15,7 +15,7 @@ export const faqs = [
       "Yes. The planned CSV workflow imports contacts, maps fields, validates phone numbers, removes duplicates, and groups leads by campaign source.",
   },
   {
-    question: "Is my data secure with GenXAI?",
+    question: "Is my data secure with AgenzReach?",
     answer:
       "Business data is stored per authenticated workspace. The implementation is being built with business-level ownership so contacts, campaigns, calls, and insights stay scoped to the correct account.",
   },
